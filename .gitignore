@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+.env*
+*.zip
+*.exe
+*.dll
+*.pdb
+selection.txt
+host.json

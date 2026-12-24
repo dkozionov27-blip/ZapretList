@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<title>Zapret List</title>
+<style>
+body{background:#121822;color:#f5f7fc;font:14px "Segoe UI",sans-serif;margin:22px}
+header{display:flex;align-items:center;gap:10px}
+header{font-weight:650;font-size:17px;margin-bottom:20px}
+small,p{color:#acbbcf}
+h1{font-size:21px;margin:4px 0 18px;overflow-wrap:anywhere}
+button{background:#334259;color:white;border:0;border-radius:9px;padding:9px 13px;font:600 14px "Segoe UI";cursor:pointer}
+button:hover{filter:brightness(1.15)}
+#add{background:#66e4bc;color:#102825;width:100%;margin-top:14px;padding:12px}
+button:disabled{opacity:.55}
+body{width:310px;margin:18px}
+#pick{width:100%;text-align:left;background:#202d40;color:#bbd7ff}
+small{display:block;line-height:1.45;margin-top:12px}
+p{margin-bottom:0;overflow-wrap:anywhere}
+</style>
+<header><img src="32.png" width="28" alt="">Zapret List</header>
+<small>Текущий сайт</small><h1></h1>
+<button id="pick" disabled>Выбери файл list-general-user.txt</button>
+<button id="add" disabled>Добавить сайт</button>
+<small>Страница перезагрузится. За 10 секунд в файл попадут все найденные домены, включая рекламу и аналитику.</small>
+<p role="status"></p>
+<script src="domain.js"></script><script src="files.js"></script><script src="panel.js"></script>
+</html>
