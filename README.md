@@ -1,10 +1,16 @@
-# Zapret List
+![Zapret List](docs/banner.png)
 
-Добавляйте домены текущего сайта в существующий файл `lists/list-general-user.txt` прямо из Chrome на Windows.
+**Русский** · [English](README.en.md)
+
+# Zapret List — расширение Chrome для добавления доменов в Zapret
+
+Нажмите **Добавить сайт**, чтобы записать домены текущей вкладки в `lists/list-general-user.txt` на Windows. Расширение соберёт адреса страницы и загружаемых ресурсов, уберёт пути и параметры из URL и пропустит повторы.
 
 [**Скачать последнюю версию**](https://github.com/dkozionov27-blip/ZapretList/releases/latest) · [Сообщить об ошибке](https://github.com/dkozionov27-blip/ZapretList/issues/new) · [История версий](CHANGELOG.md)
 
-<img src="docs/popup.png" width="346" alt="Панель Zapret List на примере example.org">
+![Как добавить сайт в Zapret из Chrome](docs/demo.gif)
+
+*Ускоренная иллюстрация на примере example.org. В расширении поиск длится 10 секунд.*
 
 ## Как это работает
 
